@@ -1,0 +1,1 @@
+# No third-party dependencies: the agent, evaluator and tests use the Python 3.10+ standard library only.
